@@ -36,4 +36,9 @@ Presentation of links on social media should be defined in meta data entries in 
 
 People, places, events, and anything that has a relationship that should be explained to SEO should be defined in meta data in the content.
 
-
+### meta property="og:image" content "link.jpg"
+     image: link.jpg
+Use images with 
+- 1.91:1 ratio.
+- minimum dimensions of 1,200 x 630 pixels.
+- file size under 8 MB.
